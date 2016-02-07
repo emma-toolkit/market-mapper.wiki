@@ -1,10 +1,10 @@
 
 ###REPOSITION ELEMENTS
-- [ ] drag elements to move them
-- [ ] show `move` cursor while hovering?
+- [x] drag elements to move them
+- [x] show `move` cursor while hovering?
 
 ###ADD NEW ELEMENT
-- [ ] small "+" button within each of the 3 sections
+- [x] small "+" button within each of the 3 sections
 - [ ] maybe only show the button while hovering in the section
 
 ###EDIT ELEMENT OR CONNECTION
