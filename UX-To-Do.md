@@ -16,7 +16,7 @@
 
 ###REMOVE ELEMENTS/CONNECTIONS
 - [x] button in property panel
-- [ ] should probably have a confirmation (modal?)
+- [x] should probably have a confirmation (modal?)
 - [ ] maybe pressing delete key while its in edit mode?
 
 ###ADDING NEW CONNECTIONS
