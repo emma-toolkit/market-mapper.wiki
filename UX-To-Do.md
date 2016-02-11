@@ -15,7 +15,7 @@
 - [x] show a property editing panel (right side?)
 
 ###REMOVE ELEMENTS/CONNECTIONS
-- [ ] button in property panel
+- [x] button in property panel
 - [ ] should probably have a confirmation (modal?)
 - [ ] maybe pressing delete key while its in edit mode?
 
