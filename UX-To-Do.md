@@ -8,11 +8,11 @@
 - [ ] maybe only show the button while hovering in the section
 
 ###EDIT ELEMENT OR CONNECTION
-- [ ] click an element or connection to put it into "edit mode"
-- [ ] dragging an element should NOT put it into edit mode
-- [ ] only one element in edit mode at a time
-- [ ] highlight it somehow (glow blue?)
-- [ ] show a property editing panel (right side?)
+- [x] click an element or connection to put it into "edit mode"
+- [x] dragging an element should NOT put it into edit mode
+- [x] only one element in edit mode at a time
+- [x] highlight it somehow (glow blue?)
+- [x] show a property editing panel (right side?)
 
 ###REMOVE ELEMENTS/CONNECTIONS
 - [ ] button in property panel
