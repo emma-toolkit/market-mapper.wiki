@@ -1,3 +1,25 @@
+### Prioritized To-Do
+- [ ] diagram title
+- [ ] add section headers
+- [ ] info panel inputs: name, type, subtype, examples, quantities, color, disruption, active
+- [ ] show quantities and disruptions on nodes + connections
+- [ ] add connections
+- [ ] changing node properties should update the node immediately, and should save
+- [ ] clicking a connection should "select" it (highlight it and show details panel)
+- [ ] delete connection
+- [ ] gray highlight rectangle around things when you click is weird
+- [ ] gray highlight circle when you click on empty space is weird
+- [ ] clicking on the main "regions" should behave as clicking on empty space (clear selection)
+- [ ] sometimes clicking makes the node stick to the mouse
+- [ ] sometimes clicking the nodes doesnt select them
+- [ ] when adding new nodes, if a node exists at the exact location already, offset location a bit
+- [ ] when you add a new node, immediately "select" it
+- [ ] show dotted line between regions instead of gray background
+- [ ] toggle map states
+- [ ] edit map title and meta-data
+- [ ] manage map states
+- [ ] export image
+
 
 ###REPOSITION ELEMENTS
 - [x] drag elements to move them
