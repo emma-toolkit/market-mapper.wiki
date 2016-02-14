@@ -43,7 +43,7 @@
 
 ###ADDING NEW CONNECTIONS
 - [x] while hovering over an element, a new connection stub appears on its corner
-- [ ] click and drag the stub to another element to make a new connection 
+- [x] click to select and click another element to make a new connection 
 - [ ] have to test to see if click/click or drag feels better
 
 
