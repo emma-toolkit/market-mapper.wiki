@@ -6,7 +6,7 @@
 - [x] add connections
 - [x] changing node properties should update the node immediately, and should save
 - [x] clicking a connection should "select" it (highlight it and show details panel)
-- [ ] delete connection
+- [x] delete connection
 - [ ] gray highlight rectangle around things when you click is weird
 - [ ] gray highlight circle when you click on empty space is weird
 - [ ] clicking on the main "regions" should behave as clicking on empty space (clear selection)
