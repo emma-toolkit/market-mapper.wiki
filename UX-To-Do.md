@@ -1,6 +1,6 @@
 ### Prioritized To-Do
-- [ ] diagram title
-- [ ] add section headers
+- [x] diagram title
+- [x] add section headers
 - [ ] info panel inputs: name, type, subtype, examples, quantities, color, disruption, active
 - [ ] show quantities and disruptions on nodes + connections
 - [x] add connections
