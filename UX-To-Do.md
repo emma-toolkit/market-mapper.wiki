@@ -1,7 +1,8 @@
 ### Prioritized To-Do
 - [x] diagram title
 - [x] add section headers
-- [ ] info panel inputs: name, type, subtype, examples, quantities, color, disruption, active
+- [x] info panel inputs: name, examples, color
+- [ ] info panel inputs: type, subtype, quantities, disruption, active
 - [ ] show quantities and disruptions on nodes + connections
 - [x] add connections
 - [x] changing node properties should update the node immediately, and should save
