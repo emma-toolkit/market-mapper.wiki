@@ -1,10 +1,10 @@
 ### Prioritized To-Do
 - [x] clicking an element should select it, even if another is selected
 - [x] clearing current selection is slow
-- [ ] clicking on the main "regions" should behave as clicking on empty space (clear selection)
+- [x] clicking on the main "regions" should behave as clicking on empty space (clear selection)
 - [ ] selection got stuck a few times, not sure how
-- [ ] deleting connections is buggy
-- [ ] pressing delete key while inputs are active should not try to delete element
+- [x] deleting connections is buggy
+- [x] pressing delete key while inputs are active should not try to delete element
 - [ ] connecting elements is awkward - while element is selected, show a handle, dragging that handle onto another element should create the connection
 - [ ] info panel for nodes: type, subtype, quantities, disruption, active
 - [ ] info panel for connections: thickness, quantities, disruptions, active
