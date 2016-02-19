@@ -1,6 +1,6 @@
 ### Prioritized To-Do
-- [ ] clicking an element should select it, even if another is selected
-- [ ] clearing current selection is slow
+- [x] clicking an element should select it, even if another is selected
+- [x] clearing current selection is slow
 - [ ] clicking on the main "regions" should behave as clicking on empty space (clear selection)
 - [ ] selection got stuck a few times, not sure how
 - [ ] deleting connections is buggy
