@@ -1,6 +1,6 @@
 ### Prioritized To-Do
 - [ ] selection got stuck a few times, not sure how
-- [ ] connecting elements is awkward - while element is selected, show a handle, dragging that handle onto another element should create the connection
+- [x] connecting elements is awkward - while element is selected, show a handle, dragging that handle onto another element should create the connection
 - [ ] info panel for nodes: type, subtype, quantities, disruption, active, color
 - [ ] info panel for connections: thickness, quantities, disruptions, active
 - [ ] show quantities on map
