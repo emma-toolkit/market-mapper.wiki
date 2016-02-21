@@ -1,12 +1,7 @@
 ### Prioritized To-Do
-- [x] clicking an element should select it, even if another is selected
-- [x] clearing current selection is slow
-- [x] clicking on the main "regions" should behave as clicking on empty space (clear selection)
 - [ ] selection got stuck a few times, not sure how
-- [x] deleting connections is buggy
-- [x] pressing delete key while inputs are active should not try to delete element
 - [ ] connecting elements is awkward - while element is selected, show a handle, dragging that handle onto another element should create the connection
-- [ ] info panel for nodes: type, subtype, quantities, disruption, active
+- [ ] info panel for nodes: type, subtype, quantities, disruption, active, color
 - [ ] info panel for connections: thickness, quantities, disruptions, active
 - [ ] show quantities on map
 - [ ] show disruptions on map
@@ -20,6 +15,7 @@
 - [ ] export image
 - [ ] splash screen when page first loads with options - load file, start new map, continue existing
 - [ ] show map title at top
+- [ ] show "legend" on map, let user add new colors to it
 
 ## Hopefully get to these:
 - [ ] edit map meta-data
