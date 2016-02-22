@@ -10,7 +10,7 @@
 - [ ] when you add a new node or connection, immediately "select" it
 - [ ] toggle map states
 - [ ] manage map states
-- [ ] save node positioning in data file
+- [x] save node positioning in data file
 - [ ] add extra text "note" element into map
 - [ ] export image
 - [ ] splash screen when page first loads with options - load file, start new map, continue existing
@@ -21,5 +21,5 @@
 - [ ] edit map meta-data
 - [ ] curved connections (add 1 handle point in center for a bezier curve)
 - [ ] add "help" icon that brings up a popup - on node editor, connection editor, document editor
-- [ ] gray highlight rectangle around things when you click is weird
-- [ ] gray highlight circle when you click on empty space is weird
+- [x] gray highlight rectangle around things when you click is weird
+- [x] gray highlight circle when you click on empty space is weird
