@@ -5,7 +5,7 @@
 - [x] info panel for connections: thickness, quantities, disruptions, active
 - [x] show quantities on map
 - [ ] show disruptions on map
-- [ ] show examples on map (interactive isnt good because these will mostly be used as images)
+- [x] show examples on map (interactive isnt good because these will mostly be used as images)
 - [ ] when adding new nodes, if a node exists at the exact location already, offset location a bit, or even better, try to put it somewhere so it's not overlapping anything
 - [ ] when you add a new node or connection, immediately "select" it
 - [ ] toggle map states
