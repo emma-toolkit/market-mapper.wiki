@@ -2,8 +2,8 @@
 - [ ] selection got stuck a few times, not sure how
 - [x] connecting elements is awkward - while element is selected, show a handle, dragging that handle onto another element should create the connection
 - [ ] info panel for nodes: type, subtype, quantities, disruption, active, color
-- [ ] info panel for connections: thickness, quantities, disruptions, active
-- [ ] show quantities on map
+- [x] info panel for connections: thickness, quantities, disruptions, active
+- [x] show quantities on map
 - [ ] show disruptions on map
 - [ ] show examples on map (interactive isnt good because these will mostly be used as images)
 - [ ] when adding new nodes, if a node exists at the exact location already, offset location a bit, or even better, try to put it somewhere so it's not overlapping anything
@@ -14,7 +14,7 @@
 - [ ] add extra text "note" element into map
 - [ ] export image
 - [ ] splash screen when page first loads with options - load file, start new map, continue existing
-- [ ] show map title at top
+- [x] show map title at top
 - [ ] show "legend" on map, let user add new colors to it
 
 ## Hopefully get to these:
