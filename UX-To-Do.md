@@ -12,12 +12,8 @@
 - [ ] show "legend" on map, let user add new colors to it, change labels on colors
 - [ ] clicking quantities on edge label should select edge
 - [ ] update diagram as you type instead of when you press enter (or shift enter)
-
-### Style
-- [ ] make quantities italic, smaller
-- [ ] make examples italic, smaller, grey
-- [ ] quantities on edges should have slightly transparent white border around text (instead of big white box)
-- [ ] less padding around element labels
+- [ ] do not allow duplicate connection b/w nodes
+- [ ] make quantities + examples inside nodes italic, smaller, gray
 
 ## Hopefully get to these:
 - [ ] edit map meta-data
