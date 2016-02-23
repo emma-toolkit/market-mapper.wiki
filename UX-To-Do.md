@@ -14,6 +14,7 @@
 - [ ] update diagram as you type instead of when you press enter (or shift enter)
 - [ ] do not allow duplicate connection b/w nodes
 - [ ] make quantities + examples inside nodes italic, smaller, gray
+- [ ] clearing selection from an edge isnt working
 
 ## Hopefully get to these:
 - [ ] edit map meta-data
