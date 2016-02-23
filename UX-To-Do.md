@@ -7,11 +7,17 @@
 - [ ] toggle map states
 - [ ] manage map states
 - [ ] add extra text "note" element into map
-- [ ] export image
+- [ ] export PNG image
 - [ ] splash screen when page first loads with options - load file, start new map, continue existing
-- [ ] show "legend" on map, let user add new colors to it
+- [ ] show "legend" on map, let user add new colors to it, change labels on colors
 - [ ] clicking quantities on edge label should select edge
 - [ ] update diagram as you type instead of when you press enter (or shift enter)
+
+### Style
+- [ ] make quantities italic, smaller
+- [ ] make examples italic, smaller, grey
+- [ ] quantities on edges should have slightly transparent white border around text (instead of big white box)
+- [ ] less padding around element labels
 
 ## Hopefully get to these:
 - [ ] edit map meta-data
