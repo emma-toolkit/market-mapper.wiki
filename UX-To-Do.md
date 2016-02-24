@@ -2,7 +2,7 @@
 - [x] info panel for nodes: type, subtype
 - [x] node "name" is optional and label should be `name || subtype || type`
 - [ ] show disruptions on map
-- [ ] disruptions on connections
+- [x] disruptions on connections
 - [ ] when you add a new node or connection, immediately "select" it
 - [ ] toggle map states
 - [ ] manage map states
