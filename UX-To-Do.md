@@ -1,5 +1,5 @@
 ### Prioritized To-Do
-- [ ] info panel for nodes: type, subtype
+- [x] info panel for nodes: type, subtype
 - [ ] node "name" is optional and label should be `name || subtype || type`
 - [ ] show disruptions on map
 - [ ] disruptions on connections
