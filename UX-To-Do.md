@@ -1,6 +1,6 @@
 ### Prioritized To-Do
 - [x] info panel for nodes: type, subtype
-- [ ] node "name" is optional and label should be `name || subtype || type`
+- [x] node "name" is optional and label should be `name || subtype || type`
 - [ ] show disruptions on map
 - [ ] disruptions on connections
 - [ ] when you add a new node or connection, immediately "select" it
