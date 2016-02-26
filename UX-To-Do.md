@@ -1,6 +1,5 @@
 ### Prioritized To-Do
-- [x] show node disruptions
-- [ ] show edge disruptions
+- [ ] show disruptions on map
 - [ ] when you add a new node or connection, immediately "select" it
 - [ ] toggle map states
 - [ ] manage map states
