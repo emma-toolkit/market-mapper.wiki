@@ -1,6 +1,6 @@
 ### Prioritized To-Do
 - [x] show disruptions on map
-- [ ] when you add a new node or connection, immediately "select" it
+- [x] when you add a new node or connection, immediately "select" it
 - [ ] toggle map states
 - [ ] manage map states
 - [ ] add extra text "note" element into map
