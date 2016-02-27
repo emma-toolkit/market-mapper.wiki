@@ -19,6 +19,7 @@
 - [ ] arrow width is buggy
 - [ ] better UI for arrow width, +/- buttons? radio?
 - [ ] line styles (solid, dotted, dashed, more?)
+- [ ] optimize performance
 
 ## Hopefully get to these:
 - [ ] edit map meta-data
