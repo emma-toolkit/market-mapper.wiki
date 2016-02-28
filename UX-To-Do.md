@@ -32,6 +32,7 @@
 - [ ] drag disruption and label up and down the arrows
 - [ ] drag disruption around the nodes
 - [ ] optimize performance
+- [ ] let user adjust position of dashed lines
 
 ## Theo to-do
 - [ ] fill in real types/subtypes
