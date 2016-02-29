@@ -33,11 +33,11 @@
 - [ ] drag disruption around the nodes
 - [ ] optimize performance
 - [ ] let user adjust position of dashed lines
+- [ ] line colors
 
 ## Theo to-do
 - [ ] fill in real types/subtypes
 - [ ] style audit
-- [ ] rename infra to "Infrastructure, inputs and services"
 - [ ] splash page - add logos, explanation of tool
 - [ ] set up new github account or org?
 - [ ] buy domain
