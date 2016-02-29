@@ -2,7 +2,7 @@
 - [x] toggle map states
 - [ ] manage map states
 - [ ] add extra text "note" element into map (text)
-- [ ] export PNG image
+- [x] export PNG image
 - [ ] splash screen when page first loads with options - load file, start new map, continue existing
 - [ ] clicking quantities on edge label should select edge
 - [ ] update diagram as you type instead of when you press enter (or shift enter)
