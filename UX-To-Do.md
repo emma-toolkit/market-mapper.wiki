@@ -1,5 +1,5 @@
 ### Must Complete for launch
-- [ ] manage map states
+- [x] manage map states
 - [ ] add extra text "note" element into map (text)
 - [ ] splash screen when page first loads with options - load file, start new map, continue existing
 - [x] update diagram as you type instead of when you press enter (or shift enter)
