@@ -7,6 +7,7 @@
 - [ ] arrow width is buggy (min should be 1, delete key shouldnt delete element)
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
 - [ ] line styles (solid, dotted, dashed, more?)
+- [ ] drag element between sections to change type
 
 ### Should complete for launch
 - [ ] better UI for arrow width, +/- buttons? radio?
