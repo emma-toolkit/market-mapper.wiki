@@ -1,26 +1,24 @@
 ### Must Complete for launch
-- [x] toggle map states
 - [ ] manage map states
 - [ ] add extra text "note" element into map (text)
-- [x] export PNG image
 - [ ] splash screen when page first loads with options - load file, start new map, continue existing
-- [ ] clicking quantities on edge label should select edge
 - [ ] update diagram as you type instead of when you press enter (or shift enter)
-- [ ] clearing selection from an edge isnt working
-- [ ] some elements disappeared when auto-layout was used? make sure no elements can be outside of viewport
-- [ ] disable quantities for elements outside of chain? (will confirm)
-- [ ] arrow width is buggy
+- [ ] clearing selection from an edge isnt working (see prop panel)
+- [ ] arrow width is buggy (min should be 1, delete key shouldnt delete element)
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
+- [ ] line styles (solid, dotted, dashed, more?)
 
 ### Should complete for launch
 - [ ] better UI for arrow width, +/- buttons? radio?
-- [ ] line styles (solid, dotted, dashed, more?)
 - [ ] add "help" icon that brings up a popup - on node editor, connection editor, document editor
+- [ ] edit map meta-data
 - [ ] auto layout UNDO (or maybe just a warning?), or maybe remove it completely?
 - [ ] make quantities + examples inside nodes italic, smaller, gray
 - [ ] do not allow duplicate connection b/w nodes
 - [ ] disruption on top of label isnt great, move to 70% up the arrow instead of center?
-- [ ] edit map meta-data
+- [ ] disable quantities for elements outside of chain? (will confirm)
+- [ ] clicking quantities on edge label should select edge
+- [ ] some elements disappeared when auto-layout was used? make sure no elements can be outside of viewport
 
 ### Nice to have
 - [ ] when connecting a new edge to a node, make anchor point center of node, highlight entire node
