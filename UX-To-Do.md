@@ -1,16 +1,12 @@
 ### Must Complete for launch
-- [x] manage map states
 - [ ] add extra text "note" element into map (text)
-- [x] splash screen when page first loads with options - load file, continue existing
 - [ ] start new from splash screen
-- [x] update diagram as you type instead of when you press enter (or shift enter)
-- [x] clearing selection from an edge isnt working (see prop panel)
 - [ ] arrow width is buggy (min should be 1, delete key shouldnt delete element)
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
 - [ ] line styles (solid, dotted, dashed, more?)
-- [ ] drag element between sections to change type
 
-### Should complete for launch
+### Post-Launch To-Do
+- [ ] drag element between sections to change type
 - [ ] better UI for arrow width, +/- buttons? radio?
 - [ ] add "help" icon that brings up a popup - on node editor, connection editor, document editor
 - [ ] edit map meta-data
@@ -22,7 +18,7 @@
 - [ ] clicking quantities on edge label should select edge
 - [ ] some elements disappeared when auto-layout was used? make sure no elements can be outside of viewport
 
-### Nice to have
+### Future To-Do
 - [ ] when connecting a new edge to a node, make anchor point center of node, highlight entire node
 - [ ] curved connections (add 1 handle point in center for a bezier curve)
 - [ ] tuck end of arrow under nodes
@@ -34,6 +30,3 @@
 - [ ] optimize performance
 - [ ] let user adjust position of dashed lines
 - [ ] line colors
-
-## Theo to-do
-- [ ] get circleci to stop running tests on gh pages branch
