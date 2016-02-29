@@ -1,9 +1,8 @@
 ### Must Complete for launch
 - [ ] add extra text "note" element into map (text)
-- [x] start new from splash screen
-- [ ] show "legend" on map, should show all colors being used, allow change labels on colors
 
 ### Post-Launch To-Do
+- [ ] show "legend" on map, should show all colors being used, allow change labels on colors
 - [ ] drag element between sections to change type
 - [ ] better UI for arrow width, +/- buttons? radio?
 - [ ] add "help" icon that brings up a popup - on node editor, connection editor, document editor
