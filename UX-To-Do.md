@@ -35,9 +35,4 @@
 - [ ] line colors
 
 ## Theo to-do
-- [ ] fill in real types/subtypes
-- [ ] style audit
-- [ ] splash page - add logos, explanation of tool
-- [ ] set up new github account or org?
-- [ ] buy domain
 - [ ] get circleci to stop running tests on gh pages branch
