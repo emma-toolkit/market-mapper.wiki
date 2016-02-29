@@ -1,5 +1,5 @@
 ### Must Complete for launch
-- [ ] toggle map states
+- [x] toggle map states
 - [ ] manage map states
 - [ ] add extra text "note" element into map (text)
 - [ ] export PNG image
