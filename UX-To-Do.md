@@ -1,6 +1,7 @@
 ### Must Complete for launch
 - [ ] add extra text "note" element into map (text)
 - [ ] dont elements ever go outside of bounding box
+- [ ] allow clearing "focus" from graph settings
 
 ### Post-Launch To-Do
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
