@@ -1,7 +1,8 @@
 ### Must Complete for launch
 - [x] manage map states
 - [ ] add extra text "note" element into map (text)
-- [ ] splash screen when page first loads with options - load file, start new map, continue existing
+- [x] splash screen when page first loads with options - load file, continue existing
+- [ ] start new from splash screen
 - [x] update diagram as you type instead of when you press enter (or shift enter)
 - [x] clearing selection from an edge isnt working (see prop panel)
 - [ ] arrow width is buggy (min should be 1, delete key shouldnt delete element)
