@@ -2,8 +2,8 @@
 - [ ] manage map states
 - [ ] add extra text "note" element into map (text)
 - [ ] splash screen when page first loads with options - load file, start new map, continue existing
-- [ ] update diagram as you type instead of when you press enter (or shift enter)
-- [ ] clearing selection from an edge isnt working (see prop panel)
+- [x] update diagram as you type instead of when you press enter (or shift enter)
+- [x] clearing selection from an edge isnt working (see prop panel)
 - [ ] arrow width is buggy (min should be 1, delete key shouldnt delete element)
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
 - [ ] line styles (solid, dotted, dashed, more?)
