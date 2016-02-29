@@ -1,6 +1,6 @@
 ### Must Complete for launch
 - [ ] add extra text "note" element into map (text)
-- [ ] start new from splash screen
+- [x] start new from splash screen
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
 
 ### Post-Launch To-Do
