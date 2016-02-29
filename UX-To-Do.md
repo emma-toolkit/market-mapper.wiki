@@ -1,9 +1,7 @@
 ### Must Complete for launch
 - [ ] add extra text "note" element into map (text)
 - [ ] start new from splash screen
-- [ ] arrow width is buggy (min should be 1, delete key shouldnt delete element)
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
-- [ ] line styles (solid, dotted, dashed, more?)
 
 ### Post-Launch To-Do
 - [ ] drag element between sections to change type
