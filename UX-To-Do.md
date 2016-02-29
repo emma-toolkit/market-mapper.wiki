@@ -2,6 +2,9 @@
 - [ ] add extra text "note" element into map (text)
 - [ ] dont elements ever go outside of bounding box
 - [ ] allow clearing "focus" from graph settings
+- [ ] when you start a new project, load project settings immediately
+- [ ] hide state switcher if only 1 state
+- [ ] do not allow removing default state
 
 ### Post-Launch To-Do
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
