@@ -4,7 +4,7 @@
 - [x] allow clearing "focus" from graph settings by clicking
 - [x] do not allow removing base state
 - [x] debug state changing properties
-- [ ] make line thickness and style variable b/w states
+- [x] make line thickness and style variable b/w states
 - [ ] store created at when user clicks "new graph"
 - [ ] dont show the "continue working" button on splash page if no graph exists (no created at)
 - [ ] store updated at when user makes changes
