@@ -4,7 +4,6 @@
 - [ ] allow clearing "focus" from graph settings by clicking
 - [ ] do not allow removing base state
 - [ ] debug state changing properties
-- [ ] update example json file
 - [ ] make line thickness and style variable b/w states
 - [ ] store created at when user clicks "new graph"
 - [ ] dont show the "continue working" button on splash page if no graph exists (no created at)
@@ -12,7 +11,7 @@
 
 ### This week
 - [ ] fix disruption on top of label (move to 70% up the arrow instead of center?)
-- [ ] drag element between sections to change type
+- [ ] constrain dragging within section only
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
 - [ ] let user toggle legend visibility in settings
 - [ ] optimize performance
@@ -24,6 +23,8 @@
 - [ ] toggle title visibility
 - [ ] style options for "note" elements (font size, color, bold, ?)
 - [ ] finalize all copy
+- [ ] update example json file
+- [ ] fix up "inherit" functionality (show inherited/override toggle and disable inputs)
 
 ### Wishlist
 - [ ] clean up taxonomy and re-enable type/subtype inputs
