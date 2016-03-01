@@ -1,15 +1,6 @@
-### Today
-- [x] finish notes functionality
-- [x] dont allow elements to go outside of bounding box (especially when adding new elements!)
-- [x] allow clearing "focus" from graph settings by clicking
-- [x] do not allow removing base state
-- [x] debug state changing properties
-- [x] make line thickness and style variable b/w states
-- [x] store created at when user clicks "new graph"
+### Should Do
 - [ ] dont show the "continue working" button on splash page if no graph exists (no created at)
 - [ ] store updated at when user makes changes
-
-### This week
 - [ ] refine note dragging
 - [ ] constrain node horizontal dragging
 - [ ] fix disruption on top of label (move to 70% up the arrow instead of center?)
@@ -27,6 +18,7 @@
 - [ ] finalize all copy
 - [ ] update example json file
 - [ ] fix up "inherit" functionality (show inherited/override toggle and disable inputs)
+- [ ] improve handle style, maybe only show while node is "active"?
 
 ### Wishlist
 - [ ] clean up taxonomy and re-enable type/subtype inputs
