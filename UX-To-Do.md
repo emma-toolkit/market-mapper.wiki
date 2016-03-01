@@ -2,8 +2,8 @@
 - [x] finish notes functionality
 - [x] dont allow elements to go outside of bounding box (especially when adding new elements!)
 - [x] allow clearing "focus" from graph settings by clicking
-- [ ] do not allow removing base state
-- [ ] debug state changing properties
+- [x] do not allow removing base state
+- [x] debug state changing properties
 - [ ] make line thickness and style variable b/w states
 - [ ] store created at when user clicks "new graph"
 - [ ] dont show the "continue working" button on splash page if no graph exists (no created at)
