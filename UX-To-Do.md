@@ -1,33 +1,42 @@
-### Must Complete for launch
-- [ ] add extra text "note" element into map (text)
-- [ ] dont elements ever go outside of bounding box
-- [ ] allow clearing "focus" from graph settings
-- [ ] when you start a new project, load project settings immediately
-- [ ] hide state switcher if only 1 state
-- [ ] do not allow removing default state
+### Today
+- [ ] finish notes functionality
+- [ ] dont allow elements to go outside of bounding box (especially when adding new elements!)
+- [ ] allow clearing "focus" from graph settings by clicking
+- [ ] do not allow removing base state
+- [ ] debug state changing properties
+- [ ] update example json file
+- [ ] make line thickness and style variable b/w states
+- [ ] store created at when user clicks "new graph"
+- [ ] dont show the "continue working" button on splash page if no graph exists (no created at)
+- [ ] store updated at when user makes changes
 
-### Post-Launch To-Do
-- [ ] show "legend" on map, should show all colors being used, allow change labels on colors
+### This week
+- [ ] fix disruption on top of label (move to 70% up the arrow instead of center?)
 - [ ] drag element between sections to change type
-- [ ] edit map meta-data
-- [ ] make quantities + examples inside nodes italic, smaller, gray
-- [ ] better UI for arrow width, +/- buttons? radio?
-- [ ] add "help" icon that brings up a popup - on node editor, connection editor, document editor
-- [ ] do not allow duplicate connection b/w nodes
-- [ ] disruption on top of label isnt great, move to 70% up the arrow instead of center?
-- [ ] disable quantities for elements outside of chain? (will confirm)
+- [ ] show "legend" on map, should show all colors being used, allow change labels on colors
+- [ ] let user toggle legend visibility in settings
+- [ ] optimize performance
+- [ ] disable quantities for elements outside of chain?
 - [ ] clicking quantities on edge label should select edge
-
-### Future To-Do
-- [ ] auto layout UNDO (or maybe just a warning?), or maybe remove it completely?
+- [ ] add "help" links to EMMA site
 - [ ] when connecting a new edge to a node, make anchor point center of node, highlight entire node
-- [ ] curved connections (add 1 handle point in center for a bezier curve)
 - [ ] tuck end of arrow under nodes
-- [ ] style settings for "note" elements (font size, color, bold, ?)
+- [ ] toggle title visibility
+- [ ] style options for "note" elements (font size, color, bold, ?)
+- [ ] finalize all copy
+
+### Wishlist
+- [ ] clean up taxonomy and re-enable type/subtype inputs
+- [ ] edit map meta-data (creator name, email, contact, etc)
+- [ ] better UI for arrow width, +/- buttons? radio?
+- [ ] line colors, more line styles?
+- [ ] add line colors and styles to legend
+- [ ] make quantities + examples inside nodes italic, smaller, gray
 - [ ] self connection style is a little weird, should show the arrow before you let go?
-- [ ] drag elements b/w sections to switch type?
 - [ ] drag disruption and label up and down the arrows
 - [ ] drag disruption around the nodes
-- [ ] optimize performance
-- [ ] let user adjust position of dashed lines
-- [ ] line colors
+- [ ] let user adjust position of section borders (dashed lines)
+- [ ] curved connections (add 1 handle point in center for a bezier curve)
+- [ ] convert main section headings into "notes"?
+- [ ] undo
+- [ ] reenable autolayout
