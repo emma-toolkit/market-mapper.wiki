@@ -1,5 +1,5 @@
 ### Today
-- [ ] finish notes functionality
+- [x] finish notes functionality
 - [ ] dont allow elements to go outside of bounding box (especially when adding new elements!)
 - [ ] allow clearing "focus" from graph settings by clicking
 - [ ] do not allow removing base state
@@ -10,6 +10,7 @@
 - [ ] store updated at when user makes changes
 
 ### This week
+- [ ] refine note dragging
 - [ ] fix disruption on top of label (move to 70% up the arrow instead of center?)
 - [ ] constrain dragging within section only
 - [ ] show "legend" on map, should show all colors being used, allow change labels on colors
