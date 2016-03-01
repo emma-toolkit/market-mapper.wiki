@@ -29,6 +29,7 @@
 - [ ] clean up taxonomy and re-enable type/subtype inputs
 - [ ] edit map meta-data (creator name, email, contact, etc)
 - [ ] better UI for arrow width, +/- buttons? radio?
+- [ ] improve state management UI
 - [ ] line colors, more line styles?
 - [ ] add line colors and styles to legend
 - [ ] make quantities + examples inside nodes italic, smaller, gray
