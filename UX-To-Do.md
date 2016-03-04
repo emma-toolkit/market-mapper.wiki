@@ -13,6 +13,7 @@
 - [ ] fix save/upload
 
 ### Wishlist
+- [ ] blurry png export
 - [ ] edit map meta-data (creator name, email, contact, etc)
 - [ ] style options for "note" elements (font size, color, bold, ?)
 - [ ] clicking quantities on edge label should select edge
