@@ -6,6 +6,8 @@
 - [ ] show "legend" on map - show disruption symbol key, show colors in use with labels
 - [ ] edit legend settings - edit color labels
 - [ ] blurry png export
+- [ ] bug - try to connect handle to a note
+- [ ] bug - disruption on edge placement when there are multiple connecting edges
 
 ### Wishlist
 - [ ] insert "help" content (more tooltips)
