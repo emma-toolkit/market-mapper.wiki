@@ -7,7 +7,7 @@
 - [x] fix disruption on top of label (move to 70% up the arrow instead of center? maybe only if disruption + quantities)
 - [ ] show "legend" on map - show disruption symbol key, show colors in use with labels
 - [ ] edit legend settings - edit color labels
-- [ ] disable quantities for elements outside of chain
+- [x] disable quantities for elements outside of chain
 - [ ] insert "help" content
 - [ ] insert more links to emma website
 - [x] fix save/upload
