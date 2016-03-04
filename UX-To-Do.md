@@ -1,7 +1,7 @@
 ### MUST DO ASAP
-- [ ] dont show the "continue working" button on splash page if no graph exists (no created at)
-- [ ] store updated at when user makes changes
-- [ ] refine note dragging
+- [x] dont show the "continue working" button on splash page if no graph exists (no created at)
+- [x] store updated at when user makes changes
+- [x] refine note dragging
 - [ ] clear note selection when clicking
 - [ ] constrain node horizontal dragging
 - [ ] fix disruption on top of label (move to 70% up the arrow instead of center? maybe only if disruption + quantities)
