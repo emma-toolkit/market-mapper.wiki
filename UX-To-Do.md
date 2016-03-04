@@ -4,7 +4,7 @@
 - [x] refine note dragging
 - [ ] clear note selection when clicking
 - [ ] constrain node horizontal dragging
-- [ ] fix disruption on top of label (move to 70% up the arrow instead of center? maybe only if disruption + quantities)
+- [x] fix disruption on top of label (move to 70% up the arrow instead of center? maybe only if disruption + quantities)
 - [ ] show "legend" on map - show disruption symbol key, show colors in use with labels
 - [ ] edit legend settings - edit color labels
 - [ ] disable quantities for elements outside of chain
