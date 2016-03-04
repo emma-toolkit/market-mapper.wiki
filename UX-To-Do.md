@@ -11,7 +11,7 @@
 - [ ] insert "help" content
 - [ ] insert more links to emma website
 - [ ] fix save/upload
-- [ ] disable all '#' links, because it breaks offline mode
+- [x] disable all '#' links, because it breaks offline mode
 
 ### Wishlist
 - [ ] blurry png export
