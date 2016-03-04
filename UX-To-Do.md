@@ -10,7 +10,7 @@
 - [ ] disable quantities for elements outside of chain
 - [ ] insert "help" content
 - [ ] insert more links to emma website
-- [ ] fix save/upload
+- [x] fix save/upload
 - [x] disable all '#' links, because it breaks offline mode
 
 ### Wishlist
