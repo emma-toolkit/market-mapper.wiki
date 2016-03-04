@@ -1,20 +1,15 @@
 ### MUST DO ASAP
-- [x] dont show the "continue working" button on splash page if no graph exists (no created at)
-- [x] store updated at when user makes changes
-- [x] refine note dragging
-- [ ] clear note selection when clicking
+- [ ] refine note dragging (incorrect offset - note jumps to center on your mouse)
+- [ ] clear note selection when clicking on map background (sometimes it works, sometimes not)
 - [ ] constrain node horizontal dragging
-- [x] fix disruption on top of label (move to 70% up the arrow instead of center? maybe only if disruption + quantities)
+- [ ] fix disruption on top of label (its currently 70% between node centers - it should be 70% b/w ends of arrow)
 - [ ] show "legend" on map - show disruption symbol key, show colors in use with labels
 - [ ] edit legend settings - edit color labels
-- [x] disable quantities for elements outside of chain
-- [ ] insert "help" content
-- [ ] insert more links to emma website
-- [x] fix save/upload
-- [x] disable all '#' links, because it breaks offline mode
+- [ ] blurry png export
 
 ### Wishlist
-- [ ] blurry png export
+- [ ] insert "help" content (more tooltips)
+- [ ] insert more links to emma website
 - [ ] edit map meta-data (creator name, email, contact, etc)
 - [ ] style options for "note" elements (font size, color, bold, ?)
 - [ ] clicking quantities on edge label should select edge
