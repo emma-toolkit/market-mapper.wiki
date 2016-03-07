@@ -1,5 +1,5 @@
 ### MUST DO ASAP
-- [ ] refine note dragging (incorrect offset - note jumps to center on your mouse)
+- [x] refine note dragging (incorrect offset - note jumps to center on your mouse)
 - [ ] clear note selection when clicking on map background (sometimes it works, sometimes not)
 - [ ] constrain node horizontal dragging
 - [ ] fix disruption on top of label (its currently 70% between node centers - it should be 70% b/w ends of arrow)
