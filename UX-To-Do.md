@@ -1,16 +1,11 @@
 ### MUST DO ASAP
-- [x] refine note dragging (incorrect offset - note jumps to center on your mouse)
-- [x] clear note selection when clicking on map background (sometimes it works, sometimes not)
-- [x] constrain node horizontal dragging
-- [ ] fix disruption on top of label (its currently 70% between node centers - it should be 70% b/w ends of arrow) [note: this is a bit complicated, can be done eventually. adjusted to 65% for now -jascha]
-- [x] show "legend" on map - show disruption symbol key, show colors in use with labels
-- [x] edit legend settings - edit color labels
-- [ ] blurry png export
-- [x] bug - try to connect handle to a note
-- [ ] bug - disruption on edge placement when there are multiple connecting edges [note: can't reproduce -jascha]
+- [ ] fix disruption on top of label (it should be 70% b/w ends of arrow, not node centers)
+- [ ] blurry png export (retina displays)
+- [ ] bug - connect a two nodes twice (so the edges are curved), add a disruption to 1 of them
+- [ ] bug - sometimes selecting a note and then clicking the background breaks everything
+- [ ] insert "help" content (more tooltips)
 
 ### Wishlist
-- [ ] insert "help" content (more tooltips)
 - [ ] insert more links to emma website
 - [ ] edit map meta-data (creator name, email, contact, etc)
 - [ ] style options for "note" elements (font size, color, bold, ?)
