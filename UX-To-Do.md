@@ -4,7 +4,7 @@
 - [x] constrain node horizontal dragging
 - [ ] fix disruption on top of label (its currently 70% between node centers - it should be 70% b/w ends of arrow)
 - [x] show "legend" on map - show disruption symbol key, show colors in use with labels
-- [ ] edit legend settings - edit color labels
+- [x] edit legend settings - edit color labels
 - [ ] blurry png export
 - [ ] bug - try to connect handle to a note
 - [ ] bug - disruption on edge placement when there are multiple connecting edges
