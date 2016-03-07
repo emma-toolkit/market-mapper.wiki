@@ -2,7 +2,7 @@
 - [x] refine note dragging (incorrect offset - note jumps to center on your mouse)
 - [x] clear note selection when clicking on map background (sometimes it works, sometimes not)
 - [x] constrain node horizontal dragging
-- [ ] fix disruption on top of label (its currently 70% between node centers - it should be 70% b/w ends of arrow)
+- [ ] fix disruption on top of label (its currently 70% between node centers - it should be 70% b/w ends of arrow) [note: this is a bit complicated, can be done eventually. adjusted to 65% for now -jascha]
 - [x] show "legend" on map - show disruption symbol key, show colors in use with labels
 - [x] edit legend settings - edit color labels
 - [ ] blurry png export
