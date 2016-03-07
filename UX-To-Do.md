@@ -7,7 +7,7 @@
 - [x] edit legend settings - edit color labels
 - [ ] blurry png export
 - [x] bug - try to connect handle to a note
-- [ ] bug - disruption on edge placement when there are multiple connecting edges
+- [ ] bug - disruption on edge placement when there are multiple connecting edges [note: can't reproduce -jascha]
 
 ### Wishlist
 - [ ] insert "help" content (more tooltips)
