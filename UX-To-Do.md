@@ -2,7 +2,7 @@
 - [x] bug - sometimes selecting a note hides the whole graph!!!
 - [ ] blurry png export (retina displays and chrome on windows!)
 - [ ] fix disruption on top of label (it should be 70% b/w ends of arrow, not node centers)
-- [ ] bug - connect a two nodes twice (so the edges are curved), add a disruption to 1 of them
+- [x] bug - connect a two nodes twice (so the edges are curved), add a disruption to 1 of them
 - [x] dont show white in the color legend
 - [ ] insert "help" content (more tooltips)
 
