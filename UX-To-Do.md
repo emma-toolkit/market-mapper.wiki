@@ -3,7 +3,7 @@
 - [ ] blurry png export (retina displays and chrome on windows!)
 - [ ] fix disruption on top of label (it should be 70% b/w ends of arrow, not node centers)
 - [ ] bug - connect a two nodes twice (so the edges are curved), add a disruption to 1 of them
-- [ ] dont show white in the color legend
+- [x] dont show white in the color legend
 - [ ] insert "help" content (more tooltips)
 
 ### Wishlist
